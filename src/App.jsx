@@ -14,6 +14,8 @@ const MFE2 = React.lazy(() =>
   })
 );
 
+// estou escutando um evento chamado de addItem
+// existem soluções melhores para troca de eventos em MFE
 window.addEventListener('addItem', (e) => console.log('Event add Item received', e.detail));
 
 function App() {
